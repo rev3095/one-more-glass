@@ -1,0 +1,7 @@
+.entry-loading { display: grid; place-content: center; gap: 14px; text-align: center; background: radial-gradient(circle at 50% 44%, rgb(83 104 116 / 13%), transparent 31%), var(--night); }
+.entry-loading__glass { justify-self: center; width: 28px; height: 38px; border: 1px solid rgb(232 221 204 / 52%); border-radius: 3px 3px 9px 9px; position: relative; }
+.entry-loading__glass::before { content: ""; position: absolute; left: 3px; right: 3px; bottom: 3px; height: 9px; background: rgb(177 92 73 / 72%); border-radius: 1px 1px 6px 6px; animation: entry-drink 1.4s ease-in-out infinite alternate; }
+.entry-loading__label { margin: 0; font-family: var(--mono); font-size: 11px; letter-spacing: .28em; color: var(--ink-dim); }
+.entry-loading__label::after { content: "..."; }
+.entry-loading small { font-size: 10px; color: var(--ink-faint); letter-spacing: .08em; }
+@keyframes entry-drink { from { height: 6px; } to { height: 14px; } }

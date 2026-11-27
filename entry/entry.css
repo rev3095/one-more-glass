@@ -1,0 +1,20 @@
+/* 진입 흐름 공용 스타일. 단계별 스타일은 steps/0N-*.css 에 있다. */
+.entry-layer { position: absolute; inset: 0; z-index: 50; pointer-events: none; }
+.entry-layer:empty { display: none; }
+.entry-screen { position: absolute; inset: 0; pointer-events: auto; font-family: var(--font); color: var(--ink); }
+
+.entry-panel {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  background: rgb(10 12 18 / 92%); border: 1px solid var(--line); padding: 32px 40px;
+}
+.entry-kicker { margin: 0; font-family: var(--mono); color: var(--gold); font-size: 11px; letter-spacing: .26em; }
+.entry-button {
+  padding: 10px 22px; background: #1d2029; border: 1px solid var(--line); color: var(--ink); font-size: 15px;
+}
+.entry-button:hover, .entry-button:focus-visible { border-color: var(--gold); outline: none; }
+.entry-button--primary { background: var(--wine); border-color: var(--wine); }
+.entry-fade-out { animation: entry-fade .42s ease forwards; }
+@keyframes entry-fade { to { opacity: 0; } }
+
+/* 도트 필터 배경(인게임 배경과 같은 방식). 캔버스 해상도 1280×720을 픽셀 그대로 키운다. */
+.entry-pixel { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
